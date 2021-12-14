@@ -1,8 +1,8 @@
 # Data types
 ## Learning
 
-I have learned how to edit the wiki page in GitHub.
+The worksheet were... 
 
 ## Barriers
 
-I am not sure how to do the cloning of the page
+Problem, how I overcame it... 
